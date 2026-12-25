@@ -1,0 +1,9 @@
+services:
+  docuflow-ai-api:
+    build: ./apps/api
+    ports:
+      - "8100:8100"
+    env_file:
+      - .env
+    environment:
+      - PYFORGE_URL=http://127.0.0.1:7130

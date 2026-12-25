@@ -1,0 +1,14 @@
+openapi: 3.1.0
+info:
+  title: DocuFlow AI — Analyzer & AI Copilot API
+  version: 1.0.0
+paths:
+  /api/v1/analyzer/run:
+    post:
+      summary: Execute Python Edge Function docuflow-risk-analyzer live on PyForge
+  /api/v1/copilot/models:
+    get:
+      summary: List AI models from PyForge Model Gateway
+  /api/v1/copilot/chat:
+    post:
+      summary: Grounded contract Q&A routed through PyForge AI Gateway

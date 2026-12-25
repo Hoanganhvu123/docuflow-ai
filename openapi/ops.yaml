@@ -1,0 +1,11 @@
+openapi: 3.1.0
+info:
+  title: DocuFlow AI — Compliance, Schedules, Realtime & Audits API
+  version: 1.0.0
+paths:
+  /api/v1/health:
+    get:
+      summary: Health & live status of all 8 PyForge engines
+  /api/v1/compliance/overview:
+    get:
+      summary: Schedules, realtime channels, secrets metadata, function logs, and audit trail

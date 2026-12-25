@@ -1,0 +1,21 @@
+openapi: 3.1.0
+info:
+  title: DocuFlow AI — Documents & Storage API
+  version: 1.0.0
+paths:
+  /api/v1/documents:
+    get:
+      summary: List all contracts & knowledge documents
+    post:
+      summary: Create document record and persist file in PyForge Storage
+  /api/v1/documents/{document_id}:
+    get:
+      summary: Get document detail with extracted risk clauses and review comments
+    delete:
+      summary: Delete document and associated records
+  /api/v1/documents/upload:
+    post:
+      summary: Upload a markdown/text contract directly into PyForge Storage df-documents
+  /api/v1/documents/{document_id}/comments:
+    post:
+      summary: Add legal review comment to a document

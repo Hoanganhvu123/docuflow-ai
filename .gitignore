@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node / Frontend
+node_modules/
+dist/
+apps/web/dist/
+.vite/
+
+# Local secrets & runtime data
+.env
+data/
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
+Thumbs.db
